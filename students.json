@@ -1,0 +1,27 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Ivan Petrenko",
+      "age": 15,
+      "course": "4",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "email": "ivan.petrenko@example.com",
+      "isEnrolled": true
+    },
+    {
+      "id": "b0f1",
+      "age": 17,
+      "course": "3",
+      "skills": [
+        "фцафацфа"
+      ],
+      "email": "yarik116117.com@gmail.com",
+      "isEnrolled": false
+    }
+  ]
+}
